@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Страница с футером</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            display: flex;
+            flex-direction: column;
+            min-height: 100vh;
+        }
+
+        /* Контент страницы для того, чтобы прижать футер к низу */
+        .content {
+            flex: 1;
+            padding: 20px;
+            text-align: center;
+        }
+
+        /* Стили футера */
+        footer {
+            background-color: #333;
+            color: white;
+            padding: 40px 20px;
+            display: flex;
+            justify-content: space-around; /* Распределяем колонки */
+            align-items: flex-start;
+            flex-wrap: wrap;
+        }
+
+        /* Колонки меню */
+        .footer-column {
+            display: flex;
+            flex-direction: column;
+            gap: 10px;
+        }
+
+        .footer-column a {
+            color: #ccc;
+            text-decoration: none; /* Убираем подчеркивание по умолчанию */
+            transition: color 0.3s;
+        }
+
+        /* ЭФФЕКТ: Подчеркивание при наведении на пункт меню */
+        .footer-column a:hover {
+            text-decoration: underline;
+            color: #fff;
+        }
+
+        /* Блок социальных сетей */
+        .social-icons {
+            display: flex;
+            gap: 15px;
+        }
+
+        /* Общий стиль для иконок соцсетей */
+        .social-icon {
+            width: 40px;
+            height: 40px;
+            background-size: contain;
+            background-repeat: no-repeat;
+            background-position: center;
+            cursor: pointer;
+            transition: background-image 0.3s ease;
+        }
+
+        /* ЭФФЕКТ: Смена фонового изображения на цветное */
+        
+        /* 1. Facebook */
+        .icon-fb {
+            background-image: url('icons/fb-gray.png'); /* Путь к серой иконке */
+        }
+        .icon-fb:hover {
+            background-image: url('icons/fb-color.png'); /* Путь к цветной иконке */
+        }
+
+        /* 2. Twitter */
+        .icon-tw {
+            background-image: url('icons/tw-gray.png');
+        }
+        .icon-tw:hover {
+            background-image: url('icons/tw-color.png');
+        }
+
+        /* 3. Instagram */
+        .icon-inst {
+            background-image: url('icons/inst-gray.png');
+        }
+        .icon-inst:hover {
+            background-image: url('icons/inst-color.png');
+        }
+
+        /* Заглушка, если картинок нет (для демонстрации) */
+        .social-icon {
+            background-color: #555;
+            border-radius: 5px;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="content">
+        <h1>Основной контент страницы</h1>
+        <p>Прокрутите вниз, чтобы увидеть футер.</p>
+    </div>
+
+    <footer>
+        <!-- Первая колонка меню -->
+        <div class="footer-column">
+            <a href="#">Главная</a>
+            <a href="#">О нас</a>
+            <a href="#">Услуги</a>
+        </div>
+
+        <!-- Вторая колонка меню -->
+        <div class="footer-column">
+            <a href="#">Новости</a>
+            <a href="#">Контакты</a>
+            <a href="#">Вакансии</a>
+        </div>
+
+        <!-- Третья колонка: социальные сети -->
+        <div class="social-icons">
+            <div class="social-icon icon-fb" title="Facebook"></div>
+            <div class="social-icon icon-tw" title="Twitter"></div>
+            <div class="social-icon icon-inst" title="Instagram"></div>
+        </div>
+    </footer>
+
+</body>
+</html>

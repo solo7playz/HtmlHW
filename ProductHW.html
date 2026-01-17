@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Список продуктов</title>
+    <style>
+        .product-list {
+            display: flex;
+            flex-wrap: wrap; 
+            gap: 15px;    
+            padding: 20px;
+            justify-content: flex-start; 
+        }
+
+        .product-item {
+            width: 150px;           
+            border: 2px solid #333;
+            padding: 15px;
+            text-align: center;
+            border-radius: 8px;    
+            box-sizing: border-box; 
+            background-color: #f9f9f9;
+        }
+
+        .product-icon {
+            font-size: 40px;
+            margin-bottom: 10px;
+        }
+
+        .product-name {
+            font-family: Arial, sans-serif;
+            font-weight: bold;
+            color: #555;
+        }
+
+        .footer-text {
+            width: 100%;          
+            text-align: center;
+            margin-top: 30px;
+            font-family: Arial, sans-serif;
+            font-style: italic;
+            color: #888;
+            border-top: 1px solid #ddd;
+            padding-top: 10px;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="product-list">
+        <div class="product-item">
+            <div class="product-icon">🍎</div>
+            <div class="product-name">Яблоко</div>
+        </div>
+
+        <div class="product-item">
+            <div class="product-icon">🍌</div>
+            <div class="product-name">Банан</div>
+        </div>
+
+        <div class="product-item">
+            <div class="product-icon">🥕</div>
+            <div class="product-name">Морковь</div>
+        </div>
+
+        <div class="product-item">
+            <div class="product-icon">🥦</div>
+            <div class="product-name">Брокколи</div>
+        </div>
+
+        <div class="product-item">
+            <div class="product-icon">🥖</div>
+            <div class="product-name">Багет</div>
+        </div>
+
+        <div class="product-item">
+            <div class="product-icon">🧀</div>
+            <div class="product-name">Сыр</div>
+        </div>
+
+        <div class="product-item">
+            <div class="product-icon">🥛</div>
+            <div class="product-name">Молоко</div>
+        </div>
+
+        <div class="product-item">
+            <div class="product-icon">🥩</div>
+            <div class="product-name">Мясо</div>
+        </div>
+
+        <div class="footer-text">that’s all</div>
+    </div>
+
+</body>
+</html>
